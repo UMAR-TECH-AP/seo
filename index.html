@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Marketing Basics: Beginner Guide to SEO, Social Media & Online Growth</title>
+  <meta name="description" content="Learn digital marketing basics in this beginner-friendly guide covering SEO, social media, content marketing, and essential tools to get started online.">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0b0f1a;
+      --card: #11162a;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #6366f1;
+      --glow: rgba(99,102,241,0.6);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #11162a, var(--bg));
+      color: var(--text);
+      line-height: 1.8;
+      overflow-x: hidden;
+    }
+
+    /* Floating background shapes */
+    .orb {
+      position: fixed;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--accent), transparent 70%);
+      filter: blur(60px);
+      opacity: 0.35;
+      animation: float 12s infinite ease-in-out;
+      z-index: -1;
+    }
+
+    .orb.one { top: 10%; left: 5%; }
+    .orb.two { bottom: 15%; right: 10%; animation-delay: 4s; }
+
+    @keyframes float {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-40px); }
+    }
+
+    header {
+      padding: 5rem 1.5rem 4rem;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 4vw, 3.2rem);
+      background: linear-gradient(90deg, #a5b4fc, #6366f1);
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 1rem;
+    }
+
+    header p {
+      max-width: 750px;
+      margin: auto;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 2rem 1.5rem 5rem;
+    }
+
+    section {
+      margin-bottom: 4rem;
+    }
+
+    h2 {
+      font-size: 1.9rem;
+      margin-bottom: 1rem;
+      position: relative;
+    }
+
+    h2::after {
+      content: "";
+      width: 60px;
+      height: 4px;
+      background: var(--accent);
+      display: block;
+      margin-top: 0.5rem;
+      border-radius: 2px;
+    }
+
+    h3 {
+      margin-top: 1.5rem;
+      font-size: 1.3rem;
+      color: #c7d2fe;
+    }
+
+    p {
+      margin-top: 0.6rem;
+      color: var(--muted);
+    }
+
+    /* Card layout */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .card {
+      background: linear-gradient(180deg, #11162a, #0c1020);
+      padding: 1.8rem;
+      border-radius: 18px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+      transform-style: preserve-3d;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) rotateX(5deg) rotateY(-5deg);
+      box-shadow: 0 30px 60px rgba(99,102,241,0.25);
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 18px;
+      margin-top: 2rem;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      padding: 2.5rem 1rem;
+      background: #0a0e1a;
+      color: var(--muted);
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(60px);
+      transition: all 0.8s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="orb one"></div>
+  <div class="orb two"></div>
+
+  <header class="reveal">
+    <h1>Digital Marketing Basics: A Beginner’s Complete Guide</h1>
+    <p>
+      Digital marketing basics are essential for anyone who wants to grow a business, brand, or personal project online.
+      Learn the foundations with modern strategies and tools.
+    </p>
+  </header>
+
+  <main>
+
+    <section class="reveal">
+      <img src="digital-marketing-basics.jpg" alt="Beginner learning digital marketing basics on a laptop">
+    </section>
+
+    <section class="reveal">
+      <h2>What Are Digital Marketing Basics?</h2>
+      <p>
+        Digital marketing basics refer to the fundamental methods used to promote products or services through search engines,
+        social media, email, and websites.
+      </p>
+    </section>
+
+    <section class="reveal">
+      <h2>Core Components of Digital Marketing Basics</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>SEO</h3>
+          <p>Optimize your website to rank higher and attract organic traffic.</p>
+        </div>
+        <div class="card">
+          <h3>Content Marketing</h3>
+          <p>Create blogs, videos, and guides that educate and engage users.</p>
+        </div>
+        <div class="card">
+          <h3>Social Media</h3>
+          <p>Build brand awareness and connect with audiences on platforms.</p>
+        </div>
+        <div class="card">
+          <h3>Email Marketing</h3>
+          <p>Nurture leads and convert subscribers into loyal customers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <h2>Getting Started</h2>
+      <p>
+        Beginners should focus on learning tools, testing strategies, and tracking results with analytics.
+      </p>
+      <p>
+        Read our guide on <a href="seo-guide.html">SEO for Beginners</a> or explore documentation on
+        <a href="https://developers.google.com/search/docs" target="_blank" rel="noopener noreferrer">Google Search Central</a>.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2025 Digital Marketing Basics • Modern Dark UI
+  </footer>
+
+  <script>
+    const reveals = document.querySelectorAll('.reveal');
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, { threshold: 0.15 });
+
+    reveals.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
